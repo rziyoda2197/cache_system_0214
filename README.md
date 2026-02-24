@@ -1,1 +1,6 @@
-# cache_system_0214
+# Simple Cache System
+
+Dictionary asosida oddiy cache tizimi.
+
+## Run
+python main.py
